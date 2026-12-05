@@ -1,5 +1,5 @@
 I'm a software engineer in Lincoln, Nebraska. Outside work, I build self-hosted software that gives people back
-control of their own data: their health records, their home server, even their TV.
+control of their own data.
 
 #### 🩸 [Sanguity](https://github.com/sanguity/sanguity) ([sanguity.com](https://sanguity.com))
 
