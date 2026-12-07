@@ -14,10 +14,12 @@ wearable data on one private timeline, on your own server.
   Raspberry Pi
 - Python · FastAPI · Docker · AGPL-3.0, now in public beta
 
-#### 🤖 [sanguity-workflow](https://github.com/sanguity/sanguity-workflow)
+#### ✅ [proofmark](https://github.com/breisen/proofmark)
 
-A Claude Code plugin that encodes how Sanguity work goes from issue to merged PR: a skill, reference docs and an MCP
-server that runs the workflow's deterministic steps as tools.
+Know when your coding agent's "done" is really done. A Claude Code plugin beside
+[Superpowers](https://github.com/obra/superpowers) that checks each change against git: the fix's test has to fail
+without the fix, nothing gets quietly weakened, each subagent runs on the model its job needs, and every change's cost
+is measured. Built while developing Sanguity, and used on it.
 
 #### 🏠 Also tinkering with
 
